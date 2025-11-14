@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #2c2b2b;
+  color: white;
+}
+
+/* Custom styles for menu components */
+.menu-item-hover {
+  transition: background-color 0.2s ease;
+}
+
+.menu-item-hover:hover:not(:disabled) {
+  background-color: rgba(28, 110, 232, 0.8);
+}
+
+.menu-copy-notification {
+  animation: fadeOut 2s ease-in-out;
+}
+
+@keyframes fadeOut {
+  0% { opacity: 1; }
+  70% { opacity: 1; }
+  100% { opacity: 0; }
+}
